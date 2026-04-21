@@ -1,0 +1,10 @@
+{
+  "name": "nexus-developer-dashboard-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Nexus-Developer-Dashboard run dev",
+    "build": "npm --prefix Nexus-Developer-Dashboard run build",
+    "lint": "npm --prefix Nexus-Developer-Dashboard run lint",
+    "preview": "npm --prefix Nexus-Developer-Dashboard run preview"
+  }
+}
